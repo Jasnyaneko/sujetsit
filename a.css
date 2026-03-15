@@ -1,0 +1,88 @@
+:root{
+    --aaa:0;
+}
+.imag{
+    background-color: rgb(60, 97, 102);
+    background-image: url(brrbrrcable.jpg);
+    margin-left: 10vw;
+    margin-right: 10vw;
+    background-position: center;
+    background-size: 100vh;
+}
+.html{background-image: url(imag.png);
+}
+#bou{
+    opacity: var(--aaa);
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,0%);
+    justify-self: center;
+    width:60vw;
+    pointer-events: none;
+    position:fixed;
+    z-index: -1;
+}
+
+.centert{
+    z-index: 3;
+    text-shadow: 0vw 0.8vw rgba(0, 0, 0, 0.116) ;
+    color: rgb(238, 126, 178);
+    opacity: calc(1 - var(--aaa)*0.5);
+    text-align: center;
+    font-size: 5vw;
+    position:sticky;
+    justify-self: center;
+    top: 10vh;
+    width: 60vw;
+    padding-bottom: 20vh;
+}
+.pol{
+    display: flex;
+    flex-direction: column;
+}
+.pol img{
+    border-radius: 0.3vw;
+    position: relative;
+    margin: 8vw;
+    object-fit: cover;
+    height: 20vw;
+    width: 16vw;
+    background-image: linear-gradient(rgb(137, 137, 147),rgb(87, 101, 98));
+    padding: 1vw;
+    padding-bottom: 4vw;
+}
+#p1{
+    right: -50vw;
+    rotate: 16deg;
+}
+#p2{
+right: 6vw;
+rotate: -16deg;
+}
+.sidegrad{
+    z-index: 2;
+    background-image: linear-gradient(to right ,rgba(130, 23, 23, 0.331),rgba(0, 0, 255, 0),rgba(130, 23, 23, 0.331));
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0%;
+    right: 0%;
+}
+.end{
+    justify-self: center;
+    z-index: 4;
+    width: 100vw;
+    height: 45vh;
+    position: relative;
+    top:5vh;
+    background-image: linear-gradient(rgba(138, 109, 109, 0),rgb(53, 55, 64),rgb(53, 55, 64),rgb(53, 55, 64));
+}
+.creditext{
+    background-image: linear-gradient(rgb(0, 255, 132),rgb(238, 255, 181));
+    background-clip: text;
+    color:transparent;
+    position: relative;
+    top:20vh;
+    text-align: center;
+    font-size: 5vw;
+}
